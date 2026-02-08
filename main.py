@@ -16,6 +16,8 @@ from app.schemas.response import APIResponse
 from fastapi.middleware.cors import CORSMiddleware
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def on_startup(application: FastAPI):
     create_db_and_tables()
