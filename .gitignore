@@ -3,13 +3,10 @@ __pycache__/
 *.py[oc]
 build/
 dist/
-temp_auto_push.bat
 wheels/
 *.egg-info
 firebase/
 # Virtual environments
 .venv
-.gitignore
-branch_structure.json
-config.bat
 node_modules
+.env
